@@ -32,15 +32,7 @@ Ce projet étudie un cas de **shortcut learning (apprentissage par raccourcis)**
 ├── README.md
 ├── requirements.txt
 ├── mini_project_when_ml_fails.ipynb    ← Notebook principal (pipeline cassé + corrigé)
-├── rapport_when_ml_fails_v4.docx       ← Rapport écrit final (Word)
 ├── rapport_when_ml_fails.pdf           ← Rapport écrit final (PDF)
-├── fig1_feature_importance.png         ← Importances MDI (Random Forest)
-├── fig2_cooccurrence.png               ← Co-occurrence et Lift des features binaires
-├── fig3_event_aligned.png              ← Moyennes alignées sur les onsets LPS
-├── fig4_controlled_experiment.png      ← Comparaison conditions A / B / C
-├── fig5_confusion_matrices.png         ← Matrices de confusion (test)
-├── fig6_horizon_sweep.png              ← F1 et Recall vs horizon de prédiction
-└── fig7_class_imbalance.png            ← Mode 2 — Déséquilibre de classes (bonus)
 ```
 
 ---
